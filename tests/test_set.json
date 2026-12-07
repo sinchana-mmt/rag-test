@@ -1,0 +1,20 @@
+[
+  {"question": "binning locked audit not done", "expected_source": "FAQ 24"},
+  {"question": "sampling qty must be greater than zero", "expected_source": "FAQ 39"},
+  {"question": "how to send receipt to erp", "expected_source": "Manual Push to the system"},
+  {"question": "reprint button not working", "expected_source": "Manual Reprint"},
+  {"question": "manual audit not getting complete", "expected_source": "Manual Manual audit"},
+  {"question": "reel is correct but showing wrong reel", "expected_source": "FAQ 13"},
+  {"question": "how many times i scan for audit", "expected_source": "FAQ 14"},
+  {"question": "batch number has $$", "expected_source": "FAQ 32"},
+  {"question": "printer not connected", "expected_source": "FAQ 36"},
+  {"question": "PR not showing in list", "expected_source": "Manual Open purchase receipts"},
+  {"question": "IQC is not enabled", "expected_source": "Manual IQC Verification"},
+  {"question": "expiry date coming blank", "expected_source": "FAQ 07"},
+  {"question": "cant do reaudit for reel", "expected_source": "Manual Audit status"},
+  {"question": "what is kaynes unique id", "expected_source": "Manual Kaynes Unique ID"},
+  {"question": "only 10 rows showing", "expected_source": "FAQ 51"},
+  {"question": "failed to parse url on login", "expected_source": "FAQ 47"},
+  {"question": "server ip changed nothing loading", "expected_source": "FAQ 61"},
+  {"question": "how to change my password", "expected_source": "NOT_FOUND"}
+]

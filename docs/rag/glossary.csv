@@ -1,0 +1,35 @@
+user_term,doc_term
+spool,reel
+roll,reel
+sticker,DigiTrail label
+tag,DigiTrail label
+rack,bin
+location,bin
+shelf,bin
+qc,IQC
+quality check,IQC
+inspection,IQC
+grn,PR
+po receipt,PR
+receipt,PR
+purchase receipt,PR
+inward,Parts In
+capture,Parts In
+scan in,Parts In
+put away,Pending Store
+storing,Pending Store
+binning,Pending Store
+send to erp,Push to system
+sync,ERP Data Sync
+upload to erp,ERP Data Sync
+reel audit,Pending Audits
+label check,Pending Audits
+verification,Label Audit Verification
+old stock,Existing stock clearance
+existing stock,Existing stock clearance
+legacy,Old Stock Upload
+kuid,Kaynes Unique ID
+kaynes id,Kaynes Unique ID
+reel id,Kaynes Unique ID
+msd,MSL
+moisture,MSL

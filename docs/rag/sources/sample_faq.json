@@ -1,0 +1,112 @@
+[
+  {
+    "case": "24",
+    "screen": "Pending Store",
+    "scenario": "Binning locked because audit is not done",
+    "what you see": "Binning is locked because audit is not done",
+    "what it means": "One reel of this PR is still waiting for audit, which locks the whole receipt for binning.",
+    "what to do": "1. Read the reel IDs in the message.\n2. Finish audit for each one: one clear photo with both labels.\n3. Go back to the same bin and scan again.",
+    "pass when": "All reels of the PR are audited",
+    "escalate when": "Every ID is audited and the lock stays — call support with the PR, Kaynes Unique ID, username, time and exact message."
+  },
+  {
+    "case": "39",
+    "screen": "IQC Verification",
+    "scenario": "Sampling quantity must be greater than zero",
+    "what you see": "Sampling qty must be greater than zero",
+    "what it means": "The sampling quantity field is empty or set to 0.",
+    "what to do": "1. Check the sampling plan for this part.\n2. Enter the correct sampling quantity (at least 1).\n3. Submit again.",
+    "pass when": "Sampling quantity is 1 or more",
+    "escalate when": "The sampling plan is missing or unclear — ask QC supervisor."
+  },
+  {
+    "case": "13",
+    "screen": "Pending Audits",
+    "scenario": "Wrong Reel shown for a correct reel",
+    "what you see": "Wrong Reel status even though the reel is correct",
+    "what it means": "The camera could not read the label clearly, or lighting was poor.",
+    "what to do": "1. Check the camera lens is clean.\n2. Make sure both labels are fully visible.\n3. Take the photo again with good lighting.\n4. If it still fails, do a manual audit.",
+    "pass when": "Photo is clear and both labels match",
+    "escalate when": "The label is damaged or the reel ID does not match the system — call support."
+  },
+  {
+    "case": "14",
+    "screen": "Pending Audits",
+    "scenario": "How many times to scan for audit",
+    "what you see": "User asks how many scans are needed",
+    "what it means": "Each reel needs one scan and one photo per audit.",
+    "what to do": "1. Scan the reel barcode once.\n2. Take one clear photo showing both labels.\n3. Submit. One scan per reel is enough.",
+    "pass when": "One scan and one photo per reel",
+    "escalate when": "System asks for repeated scans — report to IT."
+  },
+  {
+    "case": "32",
+    "screen": "Parts In",
+    "scenario": "Batch number has $$ symbols",
+    "what you see": "Batch number shows $$ in the lot field",
+    "what it means": "The lot format uses $$ as a separator between the lot number and reel number.",
+    "what to do": "1. This is expected behaviour.\n2. The $$ separates the original lot from the reel sequence.\n3. Do not edit the batch number.",
+    "pass when": "User understands the format",
+    "escalate when": "The batch number is garbled or missing entirely — report to support."
+  },
+  {
+    "case": "36",
+    "screen": "Any",
+    "scenario": "Printer not connected",
+    "what you see": "Printer not connected or print failed",
+    "what it means": "The label printer is not reachable from the device.",
+    "what to do": "1. Check the printer is powered on.\n2. Check the USB or network cable.\n3. Restart the printer.\n4. Try printing again.\n5. If still failing, ask IT to check the printer configuration.",
+    "pass when": "Label prints successfully",
+    "escalate when": "Printer hardware fault — raise an IT ticket."
+  },
+  {
+    "case": "07",
+    "screen": "Parts In",
+    "scenario": "Expiry date coming blank",
+    "what you see": "Expiry date field is blank after scanning",
+    "what it means": "The expiry date was not provided in the purchase order data from ERP.",
+    "what to do": "1. Check the PO in ERP for the expiry date.\n2. If the PO has it, re-sync the data.\n3. If the PO does not have it, enter the expiry date manually from the reel label.",
+    "pass when": "Expiry date is filled in",
+    "escalate when": "ERP data is consistently missing expiry dates — report to ERP team."
+  },
+  {
+    "case": "51",
+    "screen": "Any list screen",
+    "scenario": "Only 10 rows showing",
+    "what you see": "List shows only 10 items even though there are more",
+    "what it means": "The default page size is 10. Use the pagination controls to see more.",
+    "what to do": "1. Scroll to the bottom of the list.\n2. Click the next page arrow.\n3. Or change the rows-per-page setting to 25 or 50.",
+    "pass when": "User can see all rows",
+    "escalate when": "Pagination controls are missing — report to IT."
+  },
+  {
+    "case": "47",
+    "screen": "Login",
+    "scenario": "Failed to parse URL on login",
+    "what you see": "Failed to parse URL",
+    "what it means": "The server address in the app settings is wrong or has a typo.",
+    "what to do": "1. Open the app settings.\n2. Check the server URL — it should start with http:// or https://.\n3. Remove any extra spaces or characters.\n4. Save and try logging in again.",
+    "pass when": "Login succeeds",
+    "escalate when": "URL is correct but error persists — the server may be down. Contact IT."
+  },
+  {
+    "case": "61",
+    "screen": "Login / All screens",
+    "scenario": "Server IP changed, nothing loading",
+    "what you see": "App not loading after server IP change",
+    "what it means": "The server address has changed and the app still points to the old one.",
+    "what to do": "Ask IT to update the server URL in the app configuration.",
+    "pass when": "IT updates the configuration",
+    "escalate when": "This is an IT task — escalate immediately."
+  },
+  {
+    "case": "01",
+    "screen": "Parts In",
+    "scenario": "PR not showing in list",
+    "what you see": "Purchase receipt is missing from the list",
+    "what it means": "The PR may not have synced from ERP yet, or it has already been fully processed.",
+    "what to do": "1. Pull down to refresh the list.\n2. Check the filter — make sure 'All' or 'Open' is selected.\n3. If still missing, check in ERP whether the PR exists and is approved.\n4. Try syncing data from the ERP Data Sync screen.",
+    "pass when": "PR appears in the list",
+    "escalate when": "PR exists in ERP but not in DigiTrail after sync — contact support."
+  }
+]
